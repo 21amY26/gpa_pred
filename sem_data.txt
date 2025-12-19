@@ -1,0 +1,351 @@
+Semester: 1
+Type: Theory  
+Credits: 2
+MTE: 19.5
+CWS: 27.00
+PRS: -
+ETE: 29
+Total: 76
+Grade: A
+Grade Point: 9
+
+Semester: 1
+Type: Theory  
+Credits: 3
+MTE: 23
+CWS: 30
+PRS: -
+ETE: 33
+Total: 86
+Grade: A+
+Grade Point: 10
+
+Semester: 1
+Type: Theory  
+Credits: 4
+MTE: 18.5
+CWS: 28.5
+PRS: -
+ETE: 31
+Total: 78
+Grade: A
+Grade Point: 9
+
+Semester: 1
+Type: Theory  
+Credits: 4
+MTE: 17
+CWS: 27.5
+PRS: -
+ETE: 23
+Total: 68
+Grade: B
+Grade Point: 8
+
+Semester: 1
+Type: Theory  
+Credits: 2
+MTE: 23
+CWS: 27
+PRS: -
+ETE: 24
+Total: 74
+Grade: A
+Grade Point: 9
+
+Semester: 1
+Type: Lab  
+Credits: 1
+MTE: -
+CWS: -
+PRS: 53
+ETE: 37
+Total: 90
+Grade: A+
+Grade Point: 10
+
+Semester: 1
+Type: Theory  
+Credits: 2
+MTE: 21.5
+CWS: 24.5
+PRS: -
+ETE: 32
+Total: 78
+Grade: A+
+Grade Point: 10
+
+Semester: 2
+Type: Theory  
+Credits: 3
+MTE: 24.5
+CWS: 26.5
+PRS: -
+ETE: 28
+Total: 79
+Grade: A
+Grade Point: 9
+
+Semester: 2
+Type: Lab  
+Credits: 1
+MTE: -
+CWS: -
+PRS: 59
+ETE: 40
+Total: 99
+Grade: A+
+Grade Point: 10
+
+Semester: 2
+Type: Theory  
+Credits: 4
+MTE: 17.5
+CWS: 28
+PRS: -
+ETE: 25
+Total: 71
+Grade: A
+Grade Point: 9
+
+Semester: 2
+Type: Theory  
+Credits: 4
+MTE: 19
+CWS: 26
+PRS: -
+ETE: 20
+Total: 65
+Grade: B
+Grade Point: 8
+
+Semester: 2
+Type: Lab  
+Credits: 1
+MTE: -
+CWS: -
+PRS: 45
+ETE: 38
+Total: 83
+Grade: A+
+Grade Point: 10
+
+Semester: 2
+Type: Theory  
+Credits: 3
+MTE: 26.5
+CWS: 25
+PRS: -
+ETE: 38
+Total: 90
+Grade: A+
+Grade Point: 10
+
+Semester: 2
+Type: Lab  
+Credits: 1
+MTE: -
+CWS: -
+PRS: 50
+ETE: 37
+Total: 87
+Grade: A
+Grade Point: 9
+
+Semester: 2
+Type: Theory  
+Credits: 1
+MTE: 26
+CWS: 30
+PRS: -
+ETE: 36
+Total: 92
+Grade: A+
+Grade Point: 10
+
+Semester: 3
+Type: Theory  
+Credits: 4
+MTE: 19
+CWS: 30
+PRS: -
+ETE: 33
+Total: 82
+Grade: A
+Grade Point: 9
+
+Semester: 3
+Type: Lab  
+Credits: 1
+MTE: -
+CWS: -
+PRS: 49
+ETE: 35
+Total: 84
+Grade: B
+Grade Point: 8
+
+Semester: 3
+Type: Theory  
+Credits: 3
+MTE: 24
+CWS: 29
+PRS: -
+ETE: 27
+Total: 80
+Grade: A+
+Grade Point: 10
+
+Semester: 3
+Type: Theory  
+Credits: 4
+MTE: 24
+CWS: 29
+PRS: -
+ETE: 27
+Total: 80
+Grade: A
+Grade Point: 9
+
+Semester: 3
+Type: Theory  
+Credits: 4
+MTE: 19.5
+CWS: 28
+PRS: -
+ETE: 27
+Total: 75
+Grade: A
+Grade Point: 9
+
+Semester: 3
+Type: Lab  
+Credits: 1
+MTE: -
+CWS: -
+PRS: 54
+ETE: 36
+Total: 90
+Grade: A+
+Grade Point: 10
+
+Semester: 3
+Type: Theory  
+Credits: 4
+MTE: 18
+CWS: 29
+PRS: -
+ETE: 32
+Total: 79
+Grade: A
+Grade Point: 9
+
+Semester: 3
+Type: Lab  
+Credits: 1
+MTE: -
+CWS: -
+PRS: 46
+ETE: 37
+Total: 83
+Grade: B
+Grade Point: 8
+
+Semester: 3
+Type: Theory  
+Credits: 3
+MTE: 13
+CWS: 30
+PRS: -
+ETE: 34
+Total: 77
+Grade: A
+Grade Point: 9
+
+Semester: 4
+Type: Theory  
+Credits: 4
+MTE: 25
+CWS: 29
+PRS: -
+ETE: 35
+Total: 89
+Grade: A+
+Grade Point: 10
+
+Semester: 4
+Type: Theory  
+Credits: 3
+MTE: 27
+CWS: 30
+PRS: -
+ETE: 25
+Total: 92
+Grade: A+
+Grade Point: 10
+
+Semester: 4
+Type: Theory  
+Credits: 4
+MTE: 20
+CWS: 30
+PRS: -
+ETE: 33
+Total: 83
+Grade: A
+Grade Point: 9
+
+Semester: 4
+Type: Lab  
+Credits: 1
+MTE: -
+CWS: -
+PRS: 54
+ETE: 33
+Total: 87
+Grade: A
+Grade Point: 9
+
+Semester: 4
+Type: Theory  
+Credits: 3
+MTE: 24
+CWS: 27.75
+PRS: -
+ETE: 33
+Total: 85
+Grade: A+
+Grade Point: 10
+
+Semester: 4
+Type: Theory  
+Credits: 4
+MTE: 25
+CWS: 26
+PRS: -
+ETE: 30
+Total: 81
+Grade: A
+Grade Point: 9
+
+Semester: 4
+Type: Lab  
+Credits: 1
+MTE: -
+CWS: -
+PRS: 53
+ETE: 38
+Total: 91
+Grade: A+
+Grade Point: 10
+
+Semester: 4
+Type: Theory  
+Credits: 1
+MTE: -
+CWS: -
+PRS: 55
+ETE: 36
+Total: 91
+Grade: A+
+Grade Point: 10
